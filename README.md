@@ -1,7 +1,6 @@
 # Echo 🤖
-> A modern, responsive AI chat application built with React, Express.js, and the OpenAI API.
+A modern, responsive AI chat application built with React, Express.js, and the OpenAI API.
 
----
 
 ## 🚀 Project Vision
 
